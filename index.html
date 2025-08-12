@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest Online Library Shelf UI</title>
+  <link
+    rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z"
+    crossorigin="anonymous"
+  />
+  <script
+    src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+    integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+    integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+    crossorigin="anonymous"
+  ></script>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- Header -->
+  <header>
+    <div class="mobile-device">
+      <nav>
+        <button class="menu-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ml-auto">
+                <a class="nav-link" href="#fiction" id="navItem2">Fiction</a>
+                <a class="nav-link" href="#nonFiction" id="navItem3">Non-Fiction</a>
+                <a class="nav-link" href="#selfHelp" id="navItem4">Self-Help</a>
+                <a class="nav-link" href="#tech" id="navItem4">Tech</a>
+                <a class="nav-link" href="#history" id="navItem4">History</a>
+            </div>
+        </div>
+      </nav>
+      <div class="profile-container">
+        <img class="profile" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-testimonials-2-img.png" alt="profile" />
+        <p class="profile-name">Rahul Vijay</p>
+      </div>
+    </div>
+    <hr class="highlight"/>
+  </header>
+
+  <div class="large-device">
+    <div class="side-bar">
+      <div class="logo-container">
+        <h3 class="logo">Bn .</h3>
+        <p class="logo-name">BookNest</p>
+      </div>
+      <hr class="lg-highlight"/>
+      <nav class="navbar">
+        <a class="nav-link" href="#fiction" id="navItem2">Fiction</a>
+        <a class="nav-link" href="#nonFiction" id="navItem3">Non-Fiction</a>
+        <a class="nav-link" href="#selfHelp" id="navItem4">Self-Help</a>
+        <a class="nav-link" href="#tech" id="navItem4">Tech</a>
+        <a class="nav-link" href="#history" id="navItem4">History</a>
+      </nav>
+      <div class="bottom-con">
+        <div class="lg-profile-container">
+          <img class="lg-profile" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-testimonials-2-img.png" alt="profile" />
+          <p class="lg-profile-name">Rahul Vijay</p>
+        </div>
+        <div class="fe-container">
+          <p class="sign-out">Sign Out</p>
+          <p class="sign-out">Help</p>
+          <p class="sign-out">feedback</p>
+        </div>
+      </div>
+    </div>
+
+<!-- Hero section -->
+
+    <div class="right-side">
+      <section class="hero-section">
+        <div class="hero-container">
+          <input type="search" class="search-bar" placeholder="SEARCH"/>
+          <div class="hero-content">
+            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png" class="hero-img" alt="wing-of-fire"/>
+            <div>
+              <h1 class="hero-message">Discover your next great read from our vast collection of <span>Fiction</span> books</h1>
+              <div class="hero-btn-container">
+                <button class="hero-btn-1">Buy Now</button>
+                <button class="hero-btn-2">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<!-- Library section -->
+
+      <section class="library-section">
+        <div class="library-container">
+          <h2 class="heading-sec">Read & Study</h2>
+          <p class="dec-sec">Millions of books available through Controlled Digital Lending</p>
+          <h3 class="explore">Explore</h4>
+          <div class="books-container">
+            
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/81qj0KvzydL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Human Edge in the AI Age: Eight Timeless Mantras for Success</h4>
+                <p class="author-name">by Nitin Seth</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">5.0</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Tech</p>
+            </div>
+    
+            <div class="book-card">
+              <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Wings of Fire</h4>
+                <p class="author-name">by Arun Tiwari</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.9</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Non-fiction</p>
+            </div>
+    
+            <div class="book-card">
+              <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">The 3 mistakes of my life</h4>
+                <p class="author-name">by Chetan Bhagat</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">3.0</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Fiction</p>
+            </div>
+            
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/61PcxY5UKSL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Boundaries = Freedom</h4>
+                <p class="author-name">by Joseph Nguyen</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.6</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">English</p>
+            </div>
+    
+            <div class="book-card">
+              <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/harrypotter-img.png" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Harry Potter</h4>
+                <p class="author-name">by J.K.Rowling</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.9</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Non-fiction</p>
+            </div>
+    
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/71ZjanTqbxL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Beyond Thoughts</h4>
+                <p class="author-name">by Joseph Nguyen</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.3</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">English</p>
+            </div>
+            
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/41XAnf-m-QL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Mahabharat 2025</h4>
+                <p class="author-name">by Divyansh Mundra</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">5.0</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Fiction</p>
+            </div>
+    
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/81+ceFx9BcL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Never Lie</h4>
+                <p class="author-name">by The Housemaid Freida McFadden</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.3</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Fiction</p>
+            </div>
+    
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/710oiAMnzJL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Dear Rookie, Don’t Panic</h4>
+                <p class="author-name">by Pawan Kumar Marella</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.7</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Non-fiction</p>
+            </div>
+
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/41byUnftgoL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">The Mountain Is You</h4>
+                <p class="author-name">by Brianna Wiest</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.4</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Non-fiction</p>
+            </div>
+            
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/41svEIPBGkL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Startupology</h4>
+                <p class="author-name">by Vivek Chadha</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.7</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Tech</p>
+            </div>
+
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/61Ga-ZFeDXL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Inspired: How to Create Tech Products Customers Love</h4>
+                <p class="author-name">by Marty Cagan </p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.4</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Tech</p>
+            </div>
+          
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/61GP3KfuqRL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">THE TECH PHOENIX</h4>
+                <p class="author-name">by T.N. Manoharan</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.6</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Tech</p>
+            </div>
+
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/71eMTgyzuPL._SY342_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">Boundaryless World</h4>
+                <p class="author-name">by M Aswin Rome Pon Saravanan </p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.7</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">History</p>
+            </div>
+            
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/51baOuZG7lL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">The Kargil Story Stories of Indian Army</h4>
+                <p class="author-name">by Deepak Surana</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.7</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">History</p>
+            </div>
+
+            <div class="book-card">
+              <img src="https://m.media-amazon.com/images/I/41byUnftgoL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+              <div class="book-details">
+                <h4 class="book-title">The Mountain Is You</h4>
+                <p class="author-name">by Brianna Wiest</p>
+                <div class="same-row">
+                  <button class="read-now-btn">Read Now</button>
+                  <div class="rating-container">
+                    <p class="rating">4.4</p>
+                    <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+                  </div>
+                </div>
+              </div>
+              <p class="genre">Non-fiction</p>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="sm-hero-section">
+    <div class="hero-container">
+      <input type="search" class="search-bar" placeholder="SEARCH"/>
+      <div class="hero-content">
+        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png" class="hero-img" alt="wing-of-fire"/>
+        <div>
+          <h1 class="hero-message">Discover your next great read from our vast collection of <span>Fiction</span> books</h1>
+          <div class="hero-btn-container">
+            <button class="hero-btn-1">Buy Now</button>
+            <button class="hero-btn-2">Explore</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Library section -->
+
+  <section class="sm-library-section">
+    <div class="library-container">
+      <h2 class="heading-sec">Read & Study</h2>
+      <p class="dec-sec">Millions of books available through Controlled Digital Lending</p>
+      <h3>Explore</h4>
+      <div class="books-container">
+        
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/81qj0KvzydL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Human Edge in the AI Age: Eight Timeless Mantras for Success</h4>
+            <p class="author-name">by Nitin Seth</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">5.0</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Tech</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Wings of Fire</h4>
+            <p class="author-name">by Arun Tiwari</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.9</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Non-fiction</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">The 3 mistakes of my life</h4>
+            <p class="author-name">by Chetan Bhagat</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">3.0</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Fiction</p>
+        </div>
+        
+        
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/61PcxY5UKSL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Boundaries = Freedom</h4>
+            <p class="author-name">by Joseph Nguyen</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.6</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">English</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/harrypotter-img.png" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Harry Potter</h4>
+            <p class="author-name">by J.K.Rowling</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.9</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Non-fiction</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/71ZjanTqbxL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Beyond Thoughts</h4>
+            <p class="author-name">by Joseph Nguyen</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.3</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">English</p>
+        </div>
+        
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/41XAnf-m-QL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Mahabharat 2025</h4>
+            <p class="author-name">by Divyansh Mundra</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">5.0</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Fiction</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/81+ceFx9BcL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Never Lie</h4>
+            <p class="author-name">by The Housemaid Freida McFadden</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.3</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Fiction</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/710oiAMnzJL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Dear Rookie, Don’t Panic</h4>
+            <p class="author-name">by Pawan Kumar Marella</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.7</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Non-fiction</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/41byUnftgoL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">The Mountain Is You</h4>
+            <p class="author-name">by Brianna Wiest</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.4</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Non-fiction</p>
+        </div>
+        
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/41svEIPBGkL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Startupology</h4>
+            <p class="author-name">by Vivek Chadha</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.7</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Tech</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/61Ga-ZFeDXL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Inspired: How to Create Tech Products Customers Love</h4>
+            <p class="author-name">by Marty Cagan </p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.4</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Tech</p>
+        </div>
+      
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/61GP3KfuqRL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">THE TECH PHOENIX</h4>
+            <p class="author-name">by T.N. Manoharan</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.6</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Tech</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/71eMTgyzuPL._SY342_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">Boundaryless World</h4>
+            <p class="author-name">by M Aswin Rome Pon Saravanan </p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.7</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">History</p>
+        </div>
+        
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/51baOuZG7lL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">The Kargil Story Stories of Indian Army</h4>
+            <p class="author-name">by Deepak Surana</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.7</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">History</p>
+        </div>
+
+        <div class="book-card">
+          <img src="https://m.media-amazon.com/images/I/41byUnftgoL._SY445_SX342_ControlCacheEqualizer_.jpg" class="book-img" alt="book-img" />
+          <div class="book-details">
+            <h4 class="book-title">The Mountain Is You</h4>
+            <p class="author-name">by Brianna Wiest</p>
+            <div class="same-row">
+              <button class="read-now-btn">Read Now</button>
+              <div class="rating-container">
+                <p class="rating">4.4</p>
+                <img src="https://assets.ccbp.in/frontend/react-js/star-img.png" alt="star" class="star">
+              </div>
+            </div>
+          </div>
+          <p class="genre">Non-fiction</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <script
+      type="text/javascript"
+      src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"
+  ></script>
+</body>
+</html>
